@@ -122,6 +122,8 @@ Step-1: Start Sketch command and Select the Plane
 
 <img width="330" height="391" alt="WhatsApp Image 2026-11-29 at 15 59 20" src="https://github.com/user-attachments/assets/83c6d198-a7ef-4156-8a81-6175f4d96b21" />
 
+<img width="1045" height="697" alt="{9E6E5DFA-D5CE-4169-AEEE-54BF8D2EBD90}" src="https://github.com/user-attachments/assets/6a41d674-1f25-4c52-bf02-7a78f942775f" />
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
